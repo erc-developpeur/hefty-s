@@ -1,0 +1,247 @@
+  <!DOCTYPE html>
+<html>
+    <head>
+    <title>SIMPLE + | HOME</title>
+    <meta charset="utf-8" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" type="text/css" href="CODE DU SITE/CSS/stylehome.css" />
+    <link rel="stylesheet" type="text/css" href="TEST/TEST DE CODE.css" />
+    <script src="../CODE DU SITE/JAVASCRIPTS/home2.js" defer></script>
+    <script src="../CODE DU SITE/JAVASCRIPTS/javascripthome.js" defer></script>
+    <script src="../CODE DU SITE/JAVASCRIPTS/todo-list.js" defer></script>
+
+
+<script src="../TEST/javascript TEST.js" defer></script>
+<script src="../TEST/index.js" defer></script>
+<script src="../CODE DU SITE/JAVASCRIPTS/JS LIVE.js" defer></script>
+<link
+  rel="shortcut icon"
+  type="image/png"
+  href="CODE DU SITE/IMAGE/sketch-1687276665900-removebg-preview.png"
+/>
+  </head>
+</html>
+<body>
+    <div id="mySidenav" class="sidenav">
+        <a id="closeBtn" href="#" class="close">
+            <label class="burger-close" id="closeBtn">
+                <input type="checkbox" >
+                <span></span>
+                <span></span>
+                <span></span>
+              </label>
+        </a>
+        <ul>
+          <li><a href="#">A propos</a></li>
+          <li><a href="#">Nos services</a></li>
+          <li><a href="#">Témoignages</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      
+      <a href="#" id="openBtn">
+        <label class="burger-icon" for="burger">
+            <input type="checkbox" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+      </a>
+</body>
+<script>
+    var sidenav = document.getElementById("mySidenav");
+var openBtn = document.getElementById("openBtn");
+var closeBtn = document.getElementById("closeBtn");
+
+openBtn.onclick = openNav;
+closeBtn.onclick = closeNav;
+
+/* Set the width of the side navigation to 250px */
+function openNav() {
+  sidenav.classList.add("active");
+}
+
+/* Set the width of the side navigation to 0 */
+function closeNav() {
+  sidenav.classList.remove("active");
+}
+</script>
+<style>
+    /* Sidenav menu */
+.sidenav {
+  height: 100%;
+  width: 250px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: -250px;
+  background-color: #e8e8e8;
+  padding-top: 60px;
+  transition: left 0.5s ease;
+}
+
+/* Sidenav menu links */
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #111;
+}
+
+.sidenav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Active class */
+.sidenav.active {
+  left: 0;
+}
+
+/* Close btn padding: 8px 8px 8px 32px; */
+.sidenav .close {
+  position: absolute;
+  top: 0;
+  height: 30px;
+  width: 40px;
+  padding: 10px 0px 0px 10px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+    background-color: aqua;
+    z-index: 5;
+}
+
+/* Icône burger */
+.burger-icon {
+  position: relative;
+  width: 40px;
+  height: 30px;
+  background: transparent;
+  cursor: pointer;
+  display: block;
+}
+.burger-icon:active {
+  position: relative;
+  width: 40px;
+  height: 30px;
+  background: transparent;
+  cursor: pointer;
+  display: block;
+
+}
+
+.burger-icon input {
+  display: none;
+}
+
+.burger-icon span {
+  display: block;
+  position: absolute;
+  height: 4px;
+  width: 100%;
+  background: black;
+  border-radius: 9px;
+  opacity: 1;
+  left: 0;
+  transform: rotate(0deg);
+  transition: .25s ease-in-out;
+}
+
+.burger-icon span:nth-of-type(1) {
+  top: 0px;
+  transform-origin: left center;
+}
+
+.burger-icon span:nth-of-type(2) {
+  top: 50%;
+  transform: translateY(-50%);
+  transform-origin: left center;
+}
+
+.burger-icon span:nth-of-type(3) {
+  top: 100%;
+  transform-origin: left center;
+  transform: translateY(-100%);
+}
+
+
+
+
+
+.burger-close {
+  position: relative;
+  width: 40px;
+  height: 30px;
+  background: transparent;
+  cursor: pointer;
+  display: block;
+}
+.burger-close:active {
+  position: relative;
+  width: 40px;
+  height: 30px;
+  background: transparent;
+  cursor: pointer;
+  display: block;
+
+}
+
+.burger-close input {
+  display: none;
+}
+
+.burger-close span {
+  display: block;
+  position: absolute;
+  height: 4px;
+  width: 100%;
+  background: black;
+  border-radius: 9px;
+  opacity: 1;
+  left: 0;
+  transform: rotate(0deg);
+  transition: .25s ease-in-out;
+}
+
+
+
+
+.burger-close span:nth-of-type(1) {
+    transform: rotate(45deg);
+  top: 10px;
+  left: 0px;
+}
+
+.burger-close span:nth-of-type(2) {
+    width: 0%;
+  opacity: 0;
+}
+
+.burger-close span:nth-of-type(3) {
+  transform-origin: left center;
+  transform: rotate(-45deg);
+  top: 25px;
+  left: 5px;
+}
+
+
+
+
+</style>
+</html>
