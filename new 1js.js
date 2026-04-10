@@ -1,5 +1,5 @@
+// Initial slide index
 var slideIndex = 1;
-showSlides(slideIndex);
 
 function plusSlides(n) {
     showSlides(slideIndex += n);
@@ -319,14 +319,45 @@ generateTabItems(activeLink, activeTab);
 // Product catalog data + filtering
 // -----------------------
 const products = [
+  // BURGERS
+  { id: 'p0', name: 'Le HEFTY Giga', category: 'burger', price: 12, img: 'mega_burger_premium_1775831218371.png', popular: 100, released: '2026-04-10', rating: 5.0 },
   { id: 'p1', name: 'Double Whopper', category: 'burger', price: 19, img: 'image/kisspng-whopper-hamburger-cheeseburger-french-fries-big-ki-burger-king-5ab6e58ebe4b38.2222352015219357587795-removebg-preview.png', popular: 95, released: '2024-05-01', rating: 4.7 },
   { id: 'p2', name: 'MAXI Legumes', category: 'burger', price: 20, img: 'image/burger/transparent_2024-05-16T21-32-43.png', popular: 76, released: '2024-04-20', rating: 4.3 },
-  { id: 'p3', name: 'Simple Poulet', category: 'poulet', price: 15, img: 'https://static.vecteezy.com/system/resources/previews/034/763/822/non_2x/ai-generated-fried-chicken-burger-free-png.png', popular: 82, released: '2024-06-10', rating: 4.5 },
   { id: 'p4', name: 'TRIPLE Steak', category: 'burger', price: 28, img: 'https://www.sospizza-mamirolle.fr/wp-content/uploads/2021/04/triplecheeseburger.png', popular: 65, released: '2023-12-01', rating: 4.2 },
-  { id: 'p5', name: 'Oeuf Minute', category: 'oeuf', price: 19, img: 'image/burger/transparent_2024-05-16T21-34-01.png', popular: 70, released: '2024-01-15', rating: 4.4 },
-  { id: 'p6', name: 'Burger Kebab', category: 'kebab', price: 23, img: 'image/burger/transparent_2024-05-16T21-34-09.png', popular: 88, released: '2024-03-18', rating: 4.6 },
   { id: 'p7', name: 'Double Simple', category: 'burger', price: 15, img: 'image/burger/transparent_2024-05-16T21-35-21.png', popular: 60, released: '2024-02-22', rating: 4.0 },
-  { id: 'p8', name: 'MAXI Bacon', category: 'burger', price: 26, img: 'image/burger/transparent_2024-05-16T21-36-20.png', popular: 90, released: '2024-07-01', rating: 4.8 }
+  { id: 'p8', name: 'MAXI Bacon', category: 'burger', price: 26, img: 'image/burger/transparent_2024-05-16T21-36-20.png', popular: 90, released: '2024-07-01', rating: 4.8 },
+  { id: 'p9', name: 'HEFTY Cheese BBQ', category: 'burger', price: 14, img: 'image/BURGER DOUBLE CHEESE.png', popular: 92, released: '2024-08-10', rating: 4.9 },
+  { id: 'p10', name: 'Bacon Deluxe', category: 'burger', price: 16, img: 'image/BURGERDOUBLE CHEESE.png', popular: 85, released: '2024-09-01', rating: 4.6 },
+  
+  // POULET
+  { id: 'p3', name: 'Simple Poulet', category: 'poulet', price: 15, img: 'https://static.vecteezy.com/system/resources/previews/034/763/822/non_2x/ai-generated-fried-chicken-burger-free-png.png', popular: 82, released: '2024-06-10', rating: 4.5 },
+  { id: 'p12', name: 'Nuggets x6', category: 'poulet', price: 6, img: 'https://static.vecteezy.com/system/resources/previews/027/537/104/non_2x/crispy-golden-chicken-nuggets-isolated-on-transparent-background-png.png', popular: 98, released: '2024-01-20', rating: 4.8 },
+  { id: 'p13', name: 'Wings x5', category: 'poulet', price: 9, img: 'https://static.vecteezy.com/system/resources/previews/025/067/623/non_2x/fried-chicken-wings-with-spicy-dip-isolated-on-transparent-background-generative-ai-png.png', popular: 88, released: '2024-02-15', rating: 4.4 },
+  
+  // KEBAB
+  { id: 'p6', name: 'Burger Kebab', category: 'kebab', price: 23, img: 'image/burger/transparent_2024-05-16T21-34-09.png', popular: 88, released: '2024-03-18', rating: 4.6 },
+  { id: 'p14', name: 'Galette Hefty', category: 'kebab', price: 12, img: 'https://png.pngtree.com/png-vector/20231017/ourmid/pngtree-doner-kebab-shawarma-on-transparent-background-png-image_10206159.png', popular: 78, released: '2024-04-10', rating: 4.1 },
+  
+  // PETIT-DÉJ
+  { id: 'p5', name: 'Oeuf Minute', category: 'oeuf', price: 19, img: 'image/burger/transparent_2024-05-16T21-34-01.png', popular: 70, released: '2024-01-15', rating: 4.4 },
+  { id: 'p15', name: 'Bacon Egg Muffin', category: 'oeuf', price: 8, img: 'https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-breakfast-muffin-sandwich-with-egg-and-bacon-isolated-transparent-background-png-image_10257321.png', popular: 82, released: '2024-02-01', rating: 4.5 },
+  
+  // ACCOMPAGNEMENTS
+  { id: 'p16', name: 'Frites Maison M', category: 'accompagne', price: 4, img: 'https://png.pngtree.com/png-vector/20231020/ourmid/pngtree-french-fries-in-box-with-ketchup-isolated-transparent-background-png-image_10292700.png', popular: 99, released: '2023-10-01', rating: 4.9 },
+  { id: 'p17', name: 'Frites Maison L', category: 'accompagne', price: 5, img: 'https://png.pngtree.com/png-vector/20231020/ourmid/pngtree-french-fries-in-box-with-ketchup-isolated-transparent-background-png-image_10292700.png', popular: 95, released: '2023-10-01', rating: 4.8 },
+  { id: 'p18', name: 'Onion Rings x8', category: 'accompagne', price: 6, img: 'https://static.vecteezy.com/system/resources/previews/025/268/739/non_2x/golden-crispy-onion-rings-isolated-on-transparent-background-generative-ai-png.png', popular: 80, released: '2024-05-10', rating: 4.4 },
+  { id: 'p19', name: 'Mozzarella Sticks x4', category: 'accompagne', price: 7, img: 'https://static.vecteezy.com/system/resources/previews/025/067/647/non_2x/deep-fried-crispy-mozzarella-cheese-sticks-isolated-on-transparent-background-generative-ai-png.png', popular: 84, released: '2024-06-01', rating: 4.6 },
+  
+  // BOISSONS
+  { id: 'p20', name: 'Coca-Cola 33cl', category: 'boisson', price: 3, img: 'https://static.vecteezy.com/system/resources/previews/024/513/116/non_2x/coke-soda-can-isolated-on-transparent-background-generative-ai-png.png', popular: 100, released: '2023-01-01', rating: 5.0 },
+  { id: 'p21', name: 'Orange Juice', category: 'boisson', price: 4, img: 'https://static.vecteezy.com/system/resources/previews/027/293/566/non_2x/orange-juice-glass-isolated-on-transparent-background-png.png', popular: 70, released: '2023-05-15', rating: 4.2 },
+  { id: 'p22', name: 'Milkshake Vanille', category: 'boisson', price: 7, img: 'https://static.vecteezy.com/system/resources/previews/025/268/382/non_2x/delicious-vanilla-milkshake-isolated-on-transparent-background-generative-ai-png.png', popular: 92, released: '2024-07-01', rating: 4.9 },
+  { id: 'p23', name: 'Milkshake Chocolat', category: 'boisson', price: 7, img: 'https://static.vecteezy.com/system/resources/previews/025/067/833/non_2x/delicious-chocolate-milkshake-isolated-on-transparent-background-generative-ai-png.png', popular: 90, released: '2024-07-01', rating: 4.8 },
+  
+  // DESSERTS
+  { id: 'p24', name: 'Cookie HEFTY', category: 'dessert', price: 4, img: 'https://static.vecteezy.com/system/resources/previews/027/144/852/non_2x/chocolate-chip-cookie-isolated-on-transparent-background-png.png', popular: 88, released: '2024-10-01', rating: 4.7 },
+  { id: 'p25', name: 'Muffin Choco', category: 'dessert', price: 5, img: 'https://static.vecteezy.com/system/resources/previews/027/537/115/non_2x/delicious-chocolate-muffin-isolated-on-transparent-background-png.png', popular: 80, released: '2024-03-01', rating: 4.3 },
+  { id: 'p26', name: 'Sundae Caramel', category: 'dessert', price: 6, img: 'https://static.vecteezy.com/system/resources/previews/025/268/564/non_2x/delicious-caramel-ice-cream-sundae-isolated-on-transparent-background-generative-ai-png.png', popular: 94, released: '2024-06-20', rating: 4.8 }
 ];
 
 // Example of menu-style products: each menu includes components (name + price)
@@ -364,41 +395,37 @@ products.push(
   }
 );
 
-const productListEl = document.getElementById('product-list');
-const searchInput = document.getElementById('search-input');
-const genreFilter = document.getElementById('genre-filter');
-const sortFilter = document.getElementById('sort-filter');
+let productListEl, searchInput, genreFilter, sortFilter;
 
 function renderProducts(list) {
   if (!productListEl) return;
   // create cards markup
   const html = list.map(p => `
-    <div class="card">
-      <div class="container-image">
-        <img class="fakeburger" src="${p.img}" alt="${p.name}">
+    <div class="product-card" data-category="${p.category}">
+      <div class="product-image-wrapper">
+        <img class="product-image" src="${p.img}" alt="${p.name}">
+        ${p.popular > 90 ? '<span class="popular-badge">Populaire</span>' : ''}
       </div>
-      <div class="content">
-        <div class="detail">
-          <img class="fakeburger" src="${p.img}" alt="${p.name}">
-          <span>${p.name}</span>
-          ${p.components ? `
-            <div class="stats mt-2">
-              ${p.components.map(c => `<div class="d-flex justify-content-between p-price"><span>${c.name}</span><span>$${c.price}</span></div>`).join('')}
-            </div>
-            <div class="d-flex justify-content-between total font-weight-bold mt-4"><span>Total</span><span>$${p.components.reduce((s,c)=>s+c.price,0).toFixed(2)}</span></div>
-          ` : `
-            <p1>$${p.price}</p1>
-          `}
-          <div class="ttbutton">
-            <button class="add-to-cart" data-id="${p.id}"><img style="height: 30px" src="image/ajouter-un-panier.png" alt="add"></button>
-            <button class="pay-now"><img style="height: 30px" src="image/paiement-par-carte-de-credit.png" alt="pay"></button>
-          </div>
+      <div class="product-details">
+        <div class="product-header">
+          <h3 class="product-title">${p.name}</h3>
+          <span class="product-price">$${p.price}</span>
+        </div>
+        <div class="product-rating">
+            <i class="fas fa-star"></i>
+            <span>${p.rating}</span>
+        </div>
+        <div class="product-actions">
+          <button class="btn-add-cart" data-id="${p.id}">
+            <i class="fas fa-plus"></i> Ajouter
+          </button>
+          <button class="btn-quick-view"><i class="fas fa-eye"></i></button>
         </div>
       </div>
     </div>
   `).join('');
 
-  productListEl.innerHTML = html || '<p>Aucun produit trouvé.</p>';
+  productListEl.innerHTML = html || '<div class="no-results">Aucun burger ne correspond à votre recherche.</div>';
 }
 
 function applyFilters() {
@@ -432,31 +459,38 @@ function applyFilters() {
 
 // attach events
 document.addEventListener('DOMContentLoaded', function() {
+  // Initialize elements
+  productListEl = document.getElementById('product-list');
+  searchInput = document.getElementById('search-input');
+  genreFilter = document.getElementById('genre-filter');
+  sortFilter = document.getElementById('sort-filter');
+
   // initial render
-  renderProducts(products);
+  if (productListEl) {
+    renderProducts(products);
+  }
 
   if (searchInput) {
-    searchInput.addEventListener('input', function() {
-      applyFilters();
-    });
+    searchInput.addEventListener('input', applyFilters);
   }
   if (genreFilter) {
-    genreFilter.addEventListener('change', function() {
-      applyFilters();
-    });
+    genreFilter.addEventListener('change', applyFilters);
   }
   if (sortFilter) {
-    sortFilter.addEventListener('change', function() {
-      applyFilters();
-    });
+    sortFilter.addEventListener('change', applyFilters);
+  }
+
+  // initialize slider if elements exist
+  if (document.getElementsByClassName("custom-slider").length > 0) {
+    showSlides(slideIndex);
   }
 
   // delegate add-to-cart clicks (simple behavior)
   document.body.addEventListener('click', function(e) {
-    const btn = e.target.closest && e.target.closest('.add-to-cart');
+    const btn = e.target.closest('.btn-add-cart');
     if (btn) {
       const id = btn.getAttribute('data-id');
-      alert('Ajouté au panier: ' + id);
+      alert('Ajouté au panier : ' + id);
     }
   });
 });
