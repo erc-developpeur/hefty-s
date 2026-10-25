@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  
+  <g transform="skewX(-12) translate(42 0)" fill="#FF0000">
+    <rect x="60" y="120" width="280" height="14"/>
+    <rect x="40" y="266" width="280" height="14"/>
+  </g>
+  <text x="200" y="232" text-anchor="middle" font-family="Archivo Black, Arial Black, sans-serif" font-size="64" font-style="italic" fill="#FF0000">HEFTY'S</text>
+</svg>
